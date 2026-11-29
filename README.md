@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./crisp-proposal-gate.png" alt="Envelope with a rose-gold heart wax seal, a ring box and a VIP pass" width="700" />
+<img src="./assets/crisp-proposal-gate.png" alt="Envelope with a rose-gold heart wax seal, a ring box and a VIP pass" width="700" />
 
 # 💍 Crisp Proposal Gate
 
@@ -11,7 +11,7 @@
 ![JavaScript](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?logo=javascript&logoColor=black)
 ![GitHub Pages](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-222222?logo=github&logoColor=white)
 
-[🌐 Live View](https://handlevault-official.github.io/crisp-proposal-gate/)
+[🌐 Open the App](https://handlevault-official.github.io/crisp-proposal-gate/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
 
 </div>
 
