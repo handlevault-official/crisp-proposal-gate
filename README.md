@@ -2,6 +2,11 @@
 
 <img src="./assets/crisp-proposal-gate.png" alt="Envelope with a rose-gold heart wax seal, a ring box and a VIP pass" width="700" />
 
+<details>
+<summary></summary>
+
+<br />
+
 # 💍 Crisp Proposal Gate
 
 **An interactive, high-end digital invitation and proposal portal designed to replace boring notifications with an engaging, romantic, and gated experience.**
@@ -13,17 +18,17 @@
 
 [🌐 Open the App](https://handlevault-official.github.io/crisp-proposal-gate/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
 
-</div>
-
 ---
+
+<div align="left">
 
 Part of the **Crisp Suite** ecosystem, built for modern, aesthetic, and memorable micro-interactions.
 
-## 🌐 Live View
+### 🌐 Live View
 
 👉 **https://handlevault-official.github.io/crisp-proposal-gate/**
 
-## 🌟 Key Features
+### 🌟 Key Features
 
 - 💌 **3D Envelope Opening Effect:** Interactive rose-gold wax seal and smooth CSS 3D folding animations to build anticipation before revealing the main message.
 - 🪪 **Step-by-Step Screening Gate:** Guides users through a multi-step verification process (Name, Passcode/Anniversary Date, Proposal Type, Target Date) before granting access.
@@ -31,7 +36,7 @@ Part of the **Crisp Suite** ecosystem, built for modern, aesthetic, and memorabl
 - 🎫 **Interactive Response Flow:** Dynamic VIP passes and response actions (*"Yes, Forever ❤️"* or *"Let's Talk 💬"*).
 - ⚡ **Zero Backend / 100% Static:** Built with pure HTML, CSS, and Vanilla JavaScript. Fast, lightweight, and ready for instant deployment on **GitHub Pages**.
 
-## 🚀 Tech Stack
+### 🚀 Tech Stack
 
 | Layer | Technology |
 | --- | --- |
@@ -40,27 +45,12 @@ Part of the **Crisp Suite** ecosystem, built for modern, aesthetic, and memorabl
 | Logic | Vanilla JavaScript (DOM manipulation, step-state handlers) |
 | Hosting | GitHub Pages |
 
-## 💻 Quick Setup & Deployment
-
-1. Clone or download this repository.
-2. Make sure `index.html` and `README.md` are in the root directory.
-3. Push to your GitHub repository:
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: Crisp Proposal Gate v1.0"
-   git branch -M main
-   git remote add origin https://github.com/handlevault-official/crisp-proposal-gate.git
-   git push -u origin main
-   ```
-
-4. Enable **GitHub Pages** in **Settings → Pages** (branch `main`, folder `/ root`).
+</div>
 
 ---
 
-<div align="center">
-
 *Built with precision by the Crisp Suite team.*
+
+</details>
 
 </div>
